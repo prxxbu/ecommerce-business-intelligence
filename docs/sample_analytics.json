@@ -1,0 +1,216 @@
+{
+  "kpi_summary": [
+    {
+      "order_lines": 1166,
+      "orders": 800,
+      "completed_orders": 711,
+      "returned_orders": 58,
+      "cancelled_orders": 31,
+      "revenue_cents": 9156993,
+      "cogs_cents": 4965750,
+      "profit_cents": 4191243,
+      "aov_cents": 12879.033755274262,
+      "gross_margin": 0.45770953412326515
+    }
+  ],
+  "monthly_sales": [
+    {
+      "year_month": "2025-01",
+      "completed_orders": 52,
+      "units_sold": 180,
+      "revenue_cents": 657981,
+      "cogs_cents": 359530,
+      "profit_cents": 298451
+    },
+    {
+      "year_month": "2025-02",
+      "completed_orders": 72,
+      "units_sold": 274,
+      "revenue_cents": 928882,
+      "cogs_cents": 511140,
+      "profit_cents": 417742
+    },
+    {
+      "year_month": "2025-03",
+      "completed_orders": 56,
+      "units_sold": 213,
+      "revenue_cents": 740045,
+      "cogs_cents": 413800,
+      "profit_cents": 326245
+    },
+    {
+      "year_month": "2025-04",
+      "completed_orders": 56,
+      "units_sold": 210,
+      "revenue_cents": 760662,
+      "cogs_cents": 413100,
+      "profit_cents": 347562
+    },
+    {
+      "year_month": "2025-05",
+      "completed_orders": 62,
+      "units_sold": 232,
+      "revenue_cents": 813189,
+      "cogs_cents": 430480,
+      "profit_cents": 382709
+    },
+    {
+      "year_month": "2025-06",
+      "completed_orders": 61,
+      "units_sold": 197,
+      "revenue_cents": 625366,
+      "cogs_cents": 345550,
+      "profit_cents": 279816
+    },
+    {
+      "year_month": "2025-07",
+      "completed_orders": 61,
+      "units_sold": 234,
+      "revenue_cents": 799650,
+      "cogs_cents": 419090,
+      "profit_cents": 380560
+    },
+    {
+      "year_month": "2025-08",
+      "completed_orders": 51,
+      "units_sold": 185,
+      "revenue_cents": 614088,
+      "cogs_cents": 335470,
+      "profit_cents": 278618
+    },
+    {
+      "year_month": "2025-09",
+      "completed_orders": 48,
+      "units_sold": 175,
+      "revenue_cents": 633283,
+      "cogs_cents": 343770,
+      "profit_cents": 289513
+    },
+    {
+      "year_month": "2025-10",
+      "completed_orders": 61,
+      "units_sold": 228,
+      "revenue_cents": 778565,
+      "cogs_cents": 418440,
+      "profit_cents": 360125
+    },
+    {
+      "year_month": "2025-11",
+      "completed_orders": 67,
+      "units_sold": 243,
+      "revenue_cents": 931182,
+      "cogs_cents": 505930,
+      "profit_cents": 425252
+    },
+    {
+      "year_month": "2025-12",
+      "completed_orders": 64,
+      "units_sold": 239,
+      "revenue_cents": 874100,
+      "cogs_cents": 469450,
+      "profit_cents": 404650
+    }
+  ],
+  "category_sales": [
+    {
+      "category": "Kitchen",
+      "revenue_cents": 3538344,
+      "cogs_cents": 2030600,
+      "profit_cents": 1507744,
+      "units_sold": 531
+    },
+    {
+      "category": "Electronics",
+      "revenue_cents": 1836058,
+      "cogs_cents": 1097600,
+      "profit_cents": 738458,
+      "units_sold": 450
+    },
+    {
+      "category": "Sports",
+      "revenue_cents": 1801441,
+      "cogs_cents": 840750,
+      "profit_cents": 960691,
+      "units_sold": 559
+    },
+    {
+      "category": "Home",
+      "revenue_cents": 1459310,
+      "cogs_cents": 751640,
+      "profit_cents": 707670,
+      "units_sold": 508
+    },
+    {
+      "category": "Stationery",
+      "revenue_cents": 521840,
+      "cogs_cents": 245160,
+      "profit_cents": 276680,
+      "units_sold": 562
+    }
+  ],
+  "channel_sales": [
+    {
+      "channel": "Website",
+      "orders": 402,
+      "completed_orders": 361,
+      "returned_orders": 26,
+      "revenue_cents": 4422421,
+      "profit_cents": 2026361
+    },
+    {
+      "channel": "Marketplace",
+      "orders": 253,
+      "completed_orders": 220,
+      "returned_orders": 21,
+      "revenue_cents": 2844025,
+      "profit_cents": 1283325
+    },
+    {
+      "channel": "Mobile App",
+      "orders": 145,
+      "completed_orders": 130,
+      "returned_orders": 11,
+      "revenue_cents": 1890547,
+      "profit_cents": 881557
+    }
+  ],
+  "region_sales": [
+    {
+      "region": "North",
+      "completed_orders": 149,
+      "revenue_cents": 1986132,
+      "profit_cents": 908332
+    },
+    {
+      "region": "Central",
+      "completed_orders": 153,
+      "revenue_cents": 1942524,
+      "profit_cents": 883954
+    },
+    {
+      "region": "East",
+      "completed_orders": 159,
+      "revenue_cents": 1864076,
+      "profit_cents": 858816
+    },
+    {
+      "region": "West",
+      "completed_orders": 141,
+      "revenue_cents": 1834663,
+      "profit_cents": 848703
+    },
+    {
+      "region": "North-East",
+      "completed_orders": 109,
+      "revenue_cents": 1529598,
+      "profit_cents": 691438
+    }
+  ],
+  "repeat_customers": [
+    {
+      "purchasing_customers": 150,
+      "repeat_customers": 144,
+      "repeat_rate": 0.96
+    }
+  ]
+}

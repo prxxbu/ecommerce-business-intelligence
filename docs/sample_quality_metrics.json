@@ -1,0 +1,10 @@
+{
+  "input_lines": 1171,
+  "accepted_lines": 1166,
+  "rejected_lines": 5,
+  "distinct_orders": 800,
+  "completed_orders": 711,
+  "net_revenue_cents": 9156993,
+  "cogs_cents": 4965750,
+  "gross_profit_cents": 4191243
+}
