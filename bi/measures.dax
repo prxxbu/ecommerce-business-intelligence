@@ -1,0 +1,33 @@
+// Create each measure separately in Power BI Desktop.
+// fact_order_line column amounts are in integer SGD cents.
+
+Net Revenue (SGD) = DIVIDE(SUM(fact_order_line[net_revenue_cents]), 100)
+
+COGS (SGD) = DIVIDE(SUM(fact_order_line[cogs_cents]), 100)
+
+Gross Profit (SGD) = [Net Revenue (SGD)] - [COGS (SGD)]
+
+Gross Margin % = DIVIDE([Gross Profit (SGD)], [Net Revenue (SGD)])
+
+Orders = DISTINCTCOUNT(fact_order_line[order_id])
+
+Completed Orders = CALCULATE([Orders], fact_order_line[status] = "completed")
+
+Returned Orders = CALCULATE([Orders], fact_order_line[status] = "returned")
+
+Cancelled Orders = CALCULATE([Orders], fact_order_line[status] = "cancelled")
+
+Return Rate % = DIVIDE([Returned Orders], [Orders])
+
+Average Order Value (SGD) = DIVIDE([Net Revenue (SGD)], [Completed Orders])
+
+Units Sold = CALCULATE(SUM(fact_order_line[quantity]), fact_order_line[status] = "completed")
+
+Purchasing Customers = CALCULATE(DISTINCTCOUNT(fact_order_line[customer_id]), fact_order_line[status] = "completed")
+
+Repeat Customers =
+COUNTROWS(
+    FILTER(VALUES(dim_customer[customer_id]), [Completed Orders] > 1)
+)
+
+Repeat Customer Rate % = DIVIDE([Repeat Customers], [Purchasing Customers])
