@@ -107,6 +107,8 @@ Reproducible evidence: [quality metrics](docs/sample_quality_metrics.json) and
 
 ## Excel and Power BI
 
+![Actual Excel dashboard preview](docs/dashboard-preview.png)
+
 - Open the actual [Excel dashboard](bi/ecommerce_sales_report.xlsx), which includes
   formula-linked KPIs, a monthly trend chart, category revenue chart, SQL Extract tab
   and a revenue reconciliation check. The snapshot is the included seed-42 data.
