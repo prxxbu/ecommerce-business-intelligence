@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+warehouse/
+build/
+*.sqlite3
+.DS_Store

@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price_cents,unit_cost_cents
+P01,Desk Lamp,Home,4590,2300
+P02,Storage Basket,Home,1890,790
+P03,Cookware Set,Kitchen,11990,6600
+P04,Travel Mug,Kitchen,2490,1100
+P05,Wireless Mouse,Electronics,4990,2800
+P06,USB Hub,Electronics,3990,2100
+P07,Running Cap,Sports,2990,1200
+P08,Yoga Mat,Sports,3990,1750
+P09,Notebook,Stationery,750,320
+P10,Pen Set,Stationery,1290,550
