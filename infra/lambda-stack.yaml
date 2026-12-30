@@ -1,0 +1,52 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: E-commerce ETL Lambda over a private, existing S3 bucket
+Parameters:
+  DataBucket:
+    Type: String
+    Description: Existing private S3 bucket in this region, using SSE-S3
+  CodeKey:
+    Type: String
+    Default: deployment/ecommerce-etl.zip
+Resources:
+  ExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub arn:${AWS::Partition}:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: RetailPipelineS3
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub arn:${AWS::Partition}:s3:::${DataBucket}/raw/*
+              - Effect: Allow
+                Action: s3:PutObject
+                Resource: !Sub arn:${AWS::Partition}:s3:::${DataBucket}/curated/*
+  RetailETL:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.12
+      Handler: src.cloud_job.handler
+      Role: !GetAtt ExecutionRole.Arn
+      Code:
+        S3Bucket: !Ref DataBucket
+        S3Key: !Ref CodeKey
+      MemorySize: 256
+      Timeout: 60
+      Environment:
+        Variables:
+          DATA_BUCKET: !Ref DataBucket
+          RAW_PREFIX: raw
+          CURATED_PREFIX: curated
+Outputs:
+  FunctionName:
+    Value: !Ref RetailETL
