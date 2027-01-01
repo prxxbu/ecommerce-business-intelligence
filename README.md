@@ -136,7 +136,7 @@ but the stack and Athena statements have not been exercised in a live AWS accoun
 ### 1. Package and upload
 
 Prerequisites: configured AWS CLI, permission to create Lambda/IAM resources,
-a private dedicated S3 bucket in the chosen region, and a zip command.
+a private dedicated S3 bucket in the chosen region, and zip command.
 
 ```bash
 export AWS_DEFAULT_REGION=ap-southeast-1
